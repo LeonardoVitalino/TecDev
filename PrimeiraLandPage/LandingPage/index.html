@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" media="screen and (max-width: 1200px)" href="css/layout_tablet.css">
+    <link rel="stylesheet" media="screen and (max-width: 768px)" href="css/layout_smartphone.css">
+    <script src="https://kit.fontawesome.com/fa6968a204.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header> 
+        <!-- header é a parte de cima do site, onde noramlmente fica a parte mais importante  -->
+        <div class="container-grid conteudo-header">
+            <!-- aqui estou abrindo uma divisória para fazer o cabeçalho da landing page  -->
+            <img class="logo"  src="./imagens/logos_senai_branco.png" alt="Logo senai">
+            <!-- colocando o logo  do SENAI -->
+            <nav id="menu-header" class="menu-header">
+                <!-- Aqui estou abrindo uma nav, porque vou começar a colocar links, menu no site. Poderia colocar apenas o <a href=""></a> mas não ficaria organizado  -->
+                 <!-- fora que assim fica mehor a identificação que é um menu -->
+                <a href="#" title="Inicio da página">Inicio</a>
+                <a href="#mouse">Sobre</a>
+                <a href="#endereco">Endereço</a>
+                <a class="botao" href="mailto:exemplo@email.com">Contate-nos</a>
+            </nav>
+            <!-- fechando nav com os links que irão ficar no cabeçalho -->
+            <a class="menu-barras" href="javascript: void(0)" onclick="mostrarMenu()">
+                <!-- esse é o menu hamburguer caso o cliente ou visitante entre na pagina em uma tela menor que 768px  -->
+                <i id="icone-menu" class="fas fa-bars"></i>
+                <!-- esse id ele serve para eu poder moficar ele no css ou javascript, colocando o ID dele  -->
+                 <!-- Esse ID me da um X, para que no script no final do código eu consiga fazer a função do menu suir para entrar um x e idetificar a saída do menu -->
+            </a>
+        </div>
+        <!-- Aqui estou fechando a div, o cabeçalho do site está feito.  -->
+    </header>
+                <!-- fehcando o header, "parte mais importante do site"  -->
+    <main>
+        <!-- abrindo um main para dar inicio ao principal do site, tudo que é o "miolo" do site fica dentro do main  -->
+        <div class="banner">
+            <!-- essa é a div do topo, onde tem imagem e etc. Sem organização -->
+            <div class="container-grid conteudo-banner">
+                <!-- essa div é responsável por não deixar o conteúdo ficar grudado nos cantos da tela. sem essa div o conteúdo que fica dentro da imagem, fica no canto  -->
+                <div class="texto-banner">
+                    <!-- Essa div foi criada para pode alterar somente a escrita, onde eu posso mudar cor, fonte e não alterar as demais coisas.  -->
+                    <h1>cursos técnicos senai</h1> 
+                    <!-- escrita sobre a imagem -->
+                    <div class="linha-amarela"></div>
+                    <!-- Linha amarela para dividir as palavras no meio, mais relacionado a estética apenas -->
+                    <span class="titulo-senai">Senai Informática</span>
+                    <img class="mouse" id="mouse" src="imagens/mouse-down.png" alt="Imagem de um mouse">
+                    <!-- imagem colocada como banner  -->
+                </div>
+            </div>
+        </div>
+        <!-- fechando div do banner  -->
+        <section class="sobre-projetos">
+            <!-- aqui estou abrindo uma section para abrir o conteúdo que eu quero passar para os visitantes  -->
+            <div class="container-grid">
+                <!-- Abrindo div para a primeira informação  -->
+                <h2>Sobre os Projetos</h2>
+                <!-- titulo  -->
+                <div class="conteudo-sobre">
+                    <!-- abrindo uma div para colocar a imagem, para mexer somente nela no css  -->
+                    <img class="imagem-sobre" src="imagens/imagem-seção-sobre.jpg" alt="Homem explicando conteúdo dos cursos para vários alunos">
+                    <!-- imagem  -->
+                    <div class="texto-sobre"> 
+                        <!-- abrindo uma div para os textos sobre os projetos  -->
+                        <span class="texto-participantes">participantes</span>
+                        <!-- Aqui utilizei o Span para dar destaque na palavra PARTICIPANTE  -->
+                        <h3>Mais de 80 alunos organizados em 16 grupos</h3>
+                        <!-- titulo  -->
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae, veniam eos est laudantium modi quis ea porro dolorem fuga sint architecto et vel saepe atque nemo soluta nulla enim itaque. Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae, veniam eos est laudantium modi quis ea porro dolorem fuga sint architecto et vel saepe atque nemo soluta nulla enim itaque. Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae, veniam eos est laudantium modi quis ea porro dolorem fuga sint architecto et vel saepe atque nemo soluta nulla enim itaque.Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae, veniam eos est laudantium modi quis ea porro dolorem fuga sint architecto et vel saepe atque nemo soluta nulla enim itaque. lore</p>
+                        <!-- texto utilizado para eplicar para os participantes  -->
+                    </div>
+                </div>
+            </div>
+            <!-- Fechando div sobre os projetos  -->
+        </section>
+        <section class="info">
+            <!-- Aqui estou criando uma nova section para colocar 3 quadrados de inforamação ( Local, duração e Desafios)  -->
+            <div class="container-grid conteudo-info">
+                <!-- abrindo div para conceguir mexer somente nos quadrados -->
+                 <!-- também vou abrir uma div para cada quadrado -->
+                <div class="card-info">
+                    <!-- div para quadrado 1 -->
+                    <h3>Local</h3>
+                    <p>São Paulo</p>
+                </div>
+                <div class="card-info">
+                    <!-- div para quadrado 2 -->
+                    <h3>Duração</h3>
+                    <p>90 dias</p>
+                </div>
+                <div class="card-info">
+                    <!-- div para o quadrado 3 -->
+                    <h3>Desafios</h3>
+                    <p>+30 Desafios</p>
+                </div>
+            </div>
+        </section>
+        <!-- fechando section dos quadrados -->
+        <section class="endereco" id="endereco">
+            <!-- abrindo section para informar o endereço -->
+            <div class="container-grid conteudo-endereco">
+                <!-- Abrindo div para a escrita e a imagem  -->
+                <h2>Endereço:</h2>
+                <!-- titulo  -->
+                <div class="texto-endereco">
+                    <!-- abrindo uma div propria para o texto do endereço  -->
+                    <p>Alameda Barão de Limeira, 539 Santa Cecilia, São Paulo - SP CEP: 01202-001</p>
+                    <!-- endereço do local -->
+                </div>
+                <a href=https://goo.gl/maps/Wh6hbeFS51RCSmJQ9 target="blank"><img class="mapa" src="imagens/mapa.png" alt="Mapa mostrando a localização da escola."></a>
+                <!-- imagem do mapa -->
+            </div>
+        </section>
+        <!-- fechando section do endereço  -->
+    </main>
+    <!-- o proximo passo é o footer, como ele é apenas um rodapé, ele fica fora do main -->
+    <footer>
+        <!-- criando footer -->
+        <span>Copyright &copy; 2021 - Escola Senai de Informática</span>
+    </footer>
+    <!-- fechando footer -->
+    <script>
+        // Aqui estou criando um script para quando o site for acessado epor uma tela com o px menor que 768, ele puxa o menu hamburguer para tela
+        function mostrarMenu() {
+            // Quando o menu aparecer ele vai executar os proximos códigos. 
+            var menu = document.getElementById("menu-header");
+            // aqui ele está pegando meu menu 
+            var icone = document.getElementById("icone-menu");
+            // Aqui ele está pegando o icone do menu
+
+            if (getComputedStyle(menu).display == 'none') {
+                // verificando se o menu está escondido
+                menu.style.display = "flex";
+                // caso esteja escondido ele vai mostrar 
+                icone.classList.remove("fa-bars");
+                icone.classList.add("fa-times");
+                // Aqui estou trocando o menu, quando ele aperta o menu e asopções aparecem ele coloca um X para identificar onde sair. 
+                // Mudar para times
+            } else {
+                menu.style.display = "none";
+                // esconde o menu 
+                icone.classList.remove("fa-times");
+                icone.classList.add("fa-bars");
+                // tirando o X e colocando o Menu Hamburguer
+                // Mudar para bars
+            }
+        }
+    </script>
+    <!-- Fechando Script  -->
+</body>
+</html>
