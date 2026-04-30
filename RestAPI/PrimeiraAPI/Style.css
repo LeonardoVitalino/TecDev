@@ -1,0 +1,95 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Fundo da página */
+body {
+  background: linear-gradient(180deg, #0f172a, #020617);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card principal */
+.container {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  width: 500px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Título */
+.container h1 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+/* Texto menor */
+.container p {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* Input + botão */
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: white;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4f46e5;
+}
+
+/* Resultado */
+.resultado {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #020617;
+  border: 1px solid #334155;
+}
+
+/* Labels */
+.label {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Valor */
+.valor {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}

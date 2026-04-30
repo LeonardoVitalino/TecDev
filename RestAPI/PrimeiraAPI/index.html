@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscar CEP</title>
+</head>
+<body>
+<link rel="stylesheet" href="style.css">
+
+<div class="container">
+  <h1>Buscar endereço pelo CEP</h1>
+  <p>Digite um CEP válido para consultar o endereço completo</p>
+
+  <div class="input-group">
+    <input type="text" id="cep" placeholder="Digite o CEP" onkeypress="if(event.key === 'Enter') buscarCEP()">
+    <!-- Quando o usuário apertar o botão OU apertar o enter, o resultado vai aparecer -->
+    <button onclick="buscarCEP()">Buscar</button>
+  </div>
+
+  <div class="resultado" id="resultado"></div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
